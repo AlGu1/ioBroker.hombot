@@ -6,3 +6,6 @@ admin/i18n/flat.txt
 admin/i18n/*/flat.txt
 /.vs/slnx.sqlite
 /.vs/ioBroker.hombot/v16/.suo
+
+#ignore .commitinfo created by ioBroker release script
+.commitinfo
