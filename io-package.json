@@ -73,7 +73,10 @@
       "Alexander Gurtzick <algu1@outlook.de>"
     ],
     "compact": true,
-    "license": "MIT",
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
     "platform": "Javascript/Node.js",
     "mode": "daemon",
     "icon": "hombot.png",
